@@ -1,0 +1,24 @@
+# Global
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Laravel
+/vendor/
+storage/logs/*
+storage/framework/*
+bootstrap/cache/*
+.phpunit.result.cache
+
+# Docker
+*.pid
+
+# OS
+.DS_Store
